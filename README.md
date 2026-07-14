@@ -16,7 +16,7 @@
 ## Tech Stack
 
 - **Frontend:** [React / your framework]
-- **Backend:** [Node.js + Express / your framework]
+- **Backend:** [Java Spring Boot]
 - **Database:** MySQL
 
 ## Screenshots
